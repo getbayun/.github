@@ -7,15 +7,15 @@
 
 A self-hosted library server for comics, manga, ebooks and audiobooks, with one app for mobile and web.
 
-> **Status: planning.** There is nothing to install yet. You can read the plan and every decision behind it.
+> **Status: early development.** The server has no release yet, but you can build it yourself. You can also read the plan and every decision behind it.
 
 The project has no paywall, no telemetry and no central service. The server will never edit, move or delete files in your library.
 
 | Repository | What is inside |
 |---|---|
-| [bayun](https://github.com/getbayun/bayun) | the plan, and later the server and the app |
+| [bayun](https://github.com/getbayun/bayun) | the server and the plan, later also the app |
 | [adr](https://github.com/getbayun/adr) | design decisions and the reasons behind them |
 | [website](https://github.com/getbayun/website) | source of [getbayun.com](https://getbayun.com) |
-| [mihon](https://github.com/getbayun/mihon) | planned extension for Mihon, not started yet |
+| [mihon](https://github.com/getbayun/mihon) | extension for reading in Mihon, early version |
 
 Want to help? Start with the [contributing guide](https://github.com/getbayun/bayun/blob/main/CONTRIBUTING.md).
