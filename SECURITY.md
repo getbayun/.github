@@ -16,4 +16,4 @@ One person maintains Bayun in their free time, so a reply can take a while. We w
 
 ## Supported versions
 
-There is no release yet. Fixes go to the `main` branch.
+The project is early, so only the newest version gets fixes. They go to the `main` branch and into the next release.
